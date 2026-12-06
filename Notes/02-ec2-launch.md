@@ -1,5 +1,5 @@
 # 02 - EC2 Launch & Initial State
-Date: 2026-12-05
+*Date: 2026-12-05*
 
 ## Goal: Launch EC2
 
