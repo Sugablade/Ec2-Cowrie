@@ -4,9 +4,9 @@
 ## Goal: Create a restricted security group to launch my EC2 instance so that no one except me may access the cloud-hosted VM while I'm setting it up. 
 
 Every single inbound-rule is set to my IP (redacted for privacy reasons) for now in the setup phase. 
-![Inbound-rules](../screenshots/Security-group1.png)
+![Inbound-rules](../Screenshots/Security-group1.png)
 Outbound rules are completely open at this time so I'm able to install packages. 
-![Outbound-rules](../screenshots/Security-group2.png)
+![Outbound-rules](../Screenshots/Security-group2.png)
 
 
 ## Next steps:
