@@ -12,5 +12,8 @@ Ran into a bit of a trouble here when trying to figure out the exact path of the
 Now, to make the file unreadable to anyone but the creator, which is me, I changed the file permissions to be 400 and verified that the command applied.
 ![Permission Modification](../Screenshots/Terminal-3.png)
 Finally, everything is all setup for me to connect, now all that's left to do is to actually connect to the instance. 
-
+![Successful Connection!](../Screenshots/Terminal-4.png)
 Successfully connected! 
+Now I will document the initial state of the machine, and to prepare it for the next steps, I will update the packages and check the versions of different dependencies.
+![Initial State](../Screenshots/Terminal-5.png)
+(A note on one of the commands I issued: sudo ss -nltp lists all the services our host offers with the flags specifying the format of the output (numerically, listening sockets, TCP only, and the process owners), which in this case should just be 22. All other interfaces should just be loopbacks.)
