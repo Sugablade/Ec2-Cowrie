@@ -17,3 +17,10 @@ Successfully connected!
 Now I will document the initial state of the machine, and to prepare it for the next steps, I will update the packages and check the versions of different dependencies.
 ![Initial State](../Screenshots/Terminal-5.png)
 (A note on one of the commands I issued: sudo ss -nltp lists all the services our host offers with the flags specifying the format of the output (numerically, listening sockets, TCP only, and the process owners), which in this case should just be 22. All other interfaces should just be loopbacks.)
+
+
+
+## Next steps:
+
+- Move the real SSH to 22222
+- Expose ports 22 and 23 once Cowrie is up and running
